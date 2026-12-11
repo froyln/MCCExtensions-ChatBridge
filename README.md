@@ -17,9 +17,7 @@
 
 ## Installation
 
-```bash
-java -jar mccextensions.jar install chatbridge
-```
+Download `chatbridge-<version>.jar` from [Releases](https://github.com/froyln/MCCExtensions-ChatBridge/releases), copy it into `mccextensions/extensions/`, and restart the server.
 
 ## License
 
